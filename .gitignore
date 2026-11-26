@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Medical datasets and patient records
+raw_data/
+preprocessed/
+clinical/
+clinical_processed/
+splits/
+qc/
+nnunet/
+preprocessing_logs/
+
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+*.mhd
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.parquet
+*.npz
+*.npy
+
+# Trained models
+models/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+
+# Research outputs
+results/
+outputs/
+logs/
+*.log
+
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Temporary files
+*.bak
+*.tmp
+*.swp
+*.zip
+.DS_Store
